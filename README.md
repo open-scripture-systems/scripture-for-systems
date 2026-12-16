@@ -60,6 +60,37 @@ Three layers. Each one is small.
   placed over you. The prompts say so.
 - **These add to the AI's own safety rules.** They never replace or loosen them.
 
+## How this protects deep work
+
+People who build with AI agents ask how to keep deep work time and avoid burnout when the agents never stop.
+What has helped here is not willpower. It is putting the interruptions in one place and making the tools wait:
+
+- **One board, not a hundred pings.** Every agent writes its asks (a draft to send, a choice to make) to one
+  board file. The owner reads it in two windows a day and answers with one tap. Agents keep working on
+  everything that does not need him, and nothing interrupts him mid-thought.
+- **Nothing goes out without a yes.** A gate stops every send until the owner says yes to the exact text.
+  He never has to watch the agents in case they say something in his name.
+- **Quiet hours.** Email waits for the morning window. Outside his working hours the agents queue asks
+  instead of asking.
+- **Leases and a ledger.** Two agents never work the same thing or send the same message twice, so he never
+  has to untangle a collision.
+- **Small batches.** Changes, tests and releases are batched into one pass, so there is one thing to review,
+  not ten.
+- **One master thread.** One session talks to him; the others report to it. He has one conversation to
+  follow, not twelve.
+- **Corrections become rules the same day.** When he corrects an agent, the correction is written down with
+  his reason and given a check, so he does not have to make it twice.
+
+None of this makes the work smaller. It makes the switching smaller: the agents absorb the context
+switching, and the owner gets long blocks with nothing pulling at him.
+
+## The whole kit
+
+[harness/](harness/) is the full operations layer these rules sit on: leases, lanes, the board of asks, the
+send gate, the release guard, guards for unattended sessions, a safe commit script, config sync across
+machines and the self-improvement cadence. It has its own [README](harness/README.md), quickstart and tests.
+It was first published as `VadneyK/steward-hub` and now lives here, so everything is in one place.
+
 ## What is in this folder
 
 | Read | For |
@@ -71,13 +102,15 @@ Three layers. Each one is small.
 | [checks/](checks/) | Two small scripts: phrases to reread, and plain language for the reader |
 | [hooks/](hooks/) | The send gate and the release guard |
 | [coordination/](coordination/) | Leases and a ledger, so nothing is worked twice or sent twice |
+| [harness/](harness/) | The full kit: lanes, board, guards, sync, cadence (see its README) |
 | [SOURCES.md](SOURCES.md) | Where each file came from, what was removed, how it was checked |
 
 If you are a pastor or a founder, read [RULES.md](RULES.md) and
 [principles/principles.md](principles/principles.md). You do not need to install anything to judge whether
 this is sound.
 
-If you are a developer: Python 3.9 or newer, no packages. Run `make check`.
+If you are a developer: Python 3.9 or newer, no packages. Run `make check`. For the full kit, start at
+[harness/README.md](harness/README.md).
 
 ## What is not here
 

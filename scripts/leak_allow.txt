@@ -6,3 +6,9 @@ hooks/send_gate.py:github\.com/VadneyK/steward-hub
 scripts/leak_scan.py:github\.com/VadneyK/steward-hub
 LICENSE-CC-BY-4.0:.*
 README.md:github\.com/VadneyK/scripture-for-systems
+README.md:VadneyK/steward-hub
+harness/README.md:Kentaro Vadney
+harness/README.md:interactive
+harness/hooks/lane-loop-guard.py:interactive
+harness/skills/cdp-browser/SKILL.md:interactive
+harness/tests/test_lock.py:"m1"

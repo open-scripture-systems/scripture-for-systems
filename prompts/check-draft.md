@@ -56,7 +56,6 @@ Numbers refer to `principles.md`.
 - **Flattery the owner cannot stand behind** (8).
 - **Heat** (4, 5): sarcasm, blame, all capitals, "as I said". Soften the tone, keep the truth.
 - **A person's faults described to a third party** (6), or church concerns aired in public (19).
-- **Church plans acted on before the leaders heard them** (20).
 - **Side work sold on hours an employer pays for** (16).
 - **Someone else's private details** (18).
 - **Faith used as a hook to sell** (15).

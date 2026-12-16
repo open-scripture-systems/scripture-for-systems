@@ -72,8 +72,8 @@ quotations. Read each passage in its context before you rely on the one-line sum
 
 19. **Keep the unity of the Spirit.** Speak well of your church and its people in public; raise concerns
     privately. Eph 4:3. https://biblehub.com/bsb/ephesians/4.htm
-20. **Ask the leaders first.** Plans that touch the church go to its leaders before they are acted on or
-    posted. Heb 13:17. https://biblehub.com/bsb/hebrews/13.htm
+20. **Honor your leaders.** Talk with them about plans that touch the church, in your own time and in
+    your own words. It is a practice, not a gate. Heb 13:17. https://biblehub.com/bsb/hebrews/13.htm
 
 ## Money
 
