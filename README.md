@@ -139,7 +139,3 @@ Details are in [SOURCES.md](SOURCES.md). Scripture is cited by reference only; n
 
 Please [open an issue](https://github.com/open-scripture-systems/scripture-for-systems/issues): a verse used out of
 context, a rule that is missing or wrong, a check that misfired, or a question.
-
-## 日本語
-
-一人のクリスチャンのエンジニアが、自分の確信を AI ツールのルールとして書き、それを守らせる仕組みを作った記録です。
